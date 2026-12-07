@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vertex RP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0710;color:#efeaf7;font-family:'Tajawal',system-ui,sans-serif}
+  a{color:#c4b5fd}
+  a:hover{color:#a78bfa}
+  ::selection{background:#8b5cf6;color:#fff}
+  img{max-width:100%}
+
+  .vrp-hero{background-image:
+    linear-gradient(rgba(139,92,246,0.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139,92,246,0.10) 1px, transparent 1px);
+    background-size:42px 42px;
+    -webkit-mask-image:radial-gradient(ellipse at 50% 0%, #000 55%, transparent 90%);
+    mask-image:radial-gradient(ellipse at 50% 0%, #000 55%, transparent 90%);
+  }
+  .vrp-glow{text-shadow:0 0 26px rgba(139,92,246,0.55)}
+  button{font-family:'Tajawal',sans-serif}
+  button:hover{filter:brightness(1.12)}
+  .vrp-discord-btn,.vrp-ghost-btn{transition:box-shadow .15s,transform .15s,background .15s,border-color .15s}
+  .vrp-discord-btn:hover{box-shadow:0 10px 30px rgba(139,92,246,0.6) !important;transform:translateY(-1px)}
+  .vrp-ghost-btn:hover{background:rgba(139,92,246,0.14) !important;border-color:#8b5cf6 !important}
+  .vrp-card{transition:transform .15s,border-color .15s}
+  .vrp-card:hover{border-color:rgba(167,139,250,0.4) !important;transform:translateY(-2px)}
+
+  .tab-btn{cursor:pointer;font-size:13.5px;font-weight:700;padding:10px 18px;border-radius:999px;border:1px solid rgba(167,139,250,0.3);background:rgba(139,92,246,0.08);color:#cabdea;transition:background .15s,color .15s,box-shadow .15s}
+  .tab-btn.active{border-color:#8b5cf6;background:#8b5cf6;color:#fff;box-shadow:0 4px 14px rgba(139,92,246,0.45)}
+  .rule-panel{display:none;flex-direction:column;gap:14px}
+  .rule-panel.active{display:flex}
+
+  .wrap{width:100%;max-width:100%;overflow:hidden}
+  .container{max-width:900px;margin:0 auto;width:100%;padding:0 24px;box-sizing:border-box}
+  @media (max-width:480px){.container{padding:0 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <div style="position:relative;padding:96px 24px 110px;display:flex;flex-direction:column;align-items:center;text-align:center;background:radial-gradient(circle at 50% -10%, rgba(139,92,246,0.35), transparent 60%), linear-gradient(180deg,#120a1f 0%, #0b0710 100%);overflow:hidden">
+    <div class="vrp-hero" style="position:absolute;inset:0;pointer-events:none"></div>
+    <div style="position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:640px;height:320px;background:radial-gradient(circle, rgba(167,139,250,0.45), transparent 70%);filter:blur(10px);pointer-events:none"></div>
+
+    <div style="position:relative;display:flex;align-items:center;gap:10px;background:rgba(139,92,246,0.12);border:1px solid rgba(167,139,250,0.35);padding:8px 18px;border-radius:999px;font-size:13px;color:#d8cdfb;margin-bottom:28px;letter-spacing:.02em">
+      <span style="width:8px;height:8px;border-radius:50%;background:#34d399;display:inline-block;box-shadow:0 0 8px #34d399"></span>
+      السيرفر شغّال الحين — انضم وابدأ قصتك
+    </div>
+
+    <h1 class="vrp-glow" style="position:relative;margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(44px,8vw,86px);line-height:1.02;letter-spacing:-.02em;background:linear-gradient(135deg,#efeaf7 20%,#c4b5fd 60%,#8b5cf6 100%);-webkit-background-clip:text;background-clip:text;color:transparent">VERTEX</h1>
+    <div style="position:relative;margin-top:10px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(16px,2.6vw,22px);letter-spacing:.35em;color:#a995d9">R O L E P L A Y</div>
+
+    <p style="position:relative;max-width:560px;margin:26px 0 38px;font-size:17px;line-height:1.9;color:#bdb0d9">
+      سيرفر GTA V رول بلاي على FiveM — اقتصاد متكامل، وظائف، عصابات، وقصص واقعية. تجمّعنا الحين على الديسكورد، تعال كوّن شخصيتك وعيش التجربة معانا.
+    </p>
+
+    <div style="position:relative;display:flex;gap:14px;flex-wrap:wrap;justify-content:center">
+      <a href="https://discord.gg/3pFg2MjgA" target="_blank" rel="noopener" class="vrp-discord-btn" style="display:inline-flex;align-items:center;gap:10px;background:#8b5cf6;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:15px 30px;border-radius:12px;box-shadow:0 8px 24px rgba(139,92,246,0.45)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.2 14.2 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.073.073 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.076.076 0 0 0-.04.107c.36.698.772 1.364 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.673-3.549-13.662a.06.06 0 0 0-.031-.027ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.955 2.419-2.157 2.419Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.418 2.157-2.418 1.21 0 2.176 1.094 2.157 2.418 0 1.334-.946 2.419-2.157 2.419Z"/></svg>
+        انضم للديسكورد
+      </a>
+      <a href="#rules" class="vrp-ghost-btn" style="display:inline-flex;align-items:center;gap:8px;background:transparent;color:#efeaf7;text-decoration:none;font-weight:600;font-size:16px;padding:15px 28px;border-radius:12px;border:1px solid rgba(239,234,247,0.25)">
+        اقرأ القوانين
+      </a>
+      <a href="#store" class="vrp-ghost-btn" style="display:inline-flex;align-items:center;gap:8px;background:transparent;color:#efeaf7;text-decoration:none;font-weight:600;font-size:16px;padding:15px 28px;border-radius:12px;border:1px solid rgba(239,234,247,0.25)">
+        المتجر
+      </a>
+    </div>
+  </div>
+
+  <!-- STATS STRIP -->
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;border-top:1px solid rgba(167,139,250,0.15);border-bottom:1px solid rgba(167,139,250,0.15);background:#0e0817">
+    <div style="flex:1 1 180px;text-align:center;padding:26px 16px;border-inline-start:1px solid rgba(167,139,250,0.12)">
+      <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;color:#c4b5fd">FiveM</div>
+      <div style="font-size:13px;color:#8d7fa8;margin-top:4px">منصة اللعب</div>
+    </div>
+    <div style="flex:1 1 180px;text-align:center;padding:26px 16px;border-inline-start:1px solid rgba(167,139,250,0.12)">
+      <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;color:#c4b5fd">24/7</div>
+      <div style="font-size:13px;color:#8d7fa8;margin-top:4px">سيرفر متاح دائمًا</div>
+    </div>
+    <div style="flex:1 1 180px;text-align:center;padding:26px 16px;border-inline-start:1px solid rgba(167,139,250,0.12)">
+      <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;color:#c4b5fd">VRRP</div>
+      <div style="font-size:13px;color:#8d7fa8;margin-top:4px">اختصار السيرفر</div>
+    </div>
+    <div style="flex:1 1 180px;text-align:center;padding:26px 16px">
+      <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;color:#c4b5fd">RP</div>
+      <div style="font-size:13px;color:#8d7fa8;margin-top:4px">واقعية بالدور</div>
+    </div>
+  </div>
+
+  <!-- RULES -->
+  <div id="rules" class="container" style="padding:90px 24px 70px">
+    <div style="text-align:center;margin-bottom:38px">
+      <div style="font-size:13px;letter-spacing:.2em;color:#a78bfa;font-weight:700;margin-bottom:10px">القوانين الرسمية</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);margin:0;color:#f4f0fb">قوانين سيرفر Vertex</h2>
+      <p style="color:#9c8fbb;font-size:15px;margin-top:14px;line-height:1.8">اختر القسم اللي تبي تقرأ قوانينه. كل عضو بالسيرفر ملتزم بقوانين قسمه والقوانين العامة.</p>
+    </div>
+
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:28px" id="tabBar">
+      <button class="tab-btn active" data-cat="crime">الإجرام والعصابات</button>
+      <button class="tab-btn" data-cat="families">العوائل</button>
+      <button class="tab-btn" data-cat="police">الشرطة</button>
+      <button class="tab-btn" data-cat="ems">الإسعاف</button>
+      <button class="tab-btn" data-cat="judicial">العدل والقضاء</button>
+      <button class="tab-btn" data-cat="general">قوانين السيرفر العامة</button>
+      <button class="tab-btn" data-cat="whitelist">قوانين التفعيل</button>
+    </div>
+
+    <div id="panels"></div>
+
+    <div style="margin-top:30px;padding:18px 22px;border-radius:14px;background:rgba(139,92,246,0.08);border:1px dashed rgba(167,139,250,0.35);color:#c9bdeb;font-size:13.5px;line-height:1.8;text-align:center">
+      مخالفة أي قانون أعلاه تعرضك لعقوبات حسب تقدير الإدارة، تتدرج من تحذير إلى طرد نهائي من السيرفر.
+    </div>
+  </div>
+
+  <!-- STORE -->
+  <div id="store" style="padding:80px 24px;background:#0e0817;border-top:1px solid rgba(167,139,250,0.15);border-bottom:1px solid rgba(167,139,250,0.15)">
+    <div style="max-width:980px;margin:0 auto">
+      <div style="text-align:center;margin-bottom:38px">
+        <div style="font-size:13px;letter-spacing:.2em;color:#a78bfa;font-weight:700;margin-bottom:10px">المتجر الرسمي</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);margin:0;color:#f4f0fb">متجر Vertex</h2>
+        <p style="color:#9c8fbb;font-size:15px;margin-top:14px;line-height:1.8">الأسعار أدناه أمثلة توضيحية — عدّلها حسب أسعار متجرك الفعلية.</p>
+      </div>
+      <div id="storeGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px"></div>
+    </div>
+  </div>
+
+  <!-- PRIORITY TIERS -->
+  <div id="priority" class="container" style="padding:90px 24px;max-width:1040px">
+    <div style="text-align:center;margin-bottom:44px">
+      <div style="font-size:13px;letter-spacing:.2em;color:#a78bfa;font-weight:700;margin-bottom:10px">VERTEX+</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);margin:0;color:#f4f0fb">باقات أولوية الدخول</h2>
+      <p style="color:#9c8fbb;font-size:15px;margin-top:14px;line-height:1.8">قلل وقت الانتظار وادخل أسرع. الأسعار أدناه أمثلة توضيحية — عدّلها حسب باقاتك الفعلية.</p>
+    </div>
+    <div id="tiersGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px"></div>
+  </div>
+
+  <!-- CTA -->
+  <div style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);padding:60px 24px;text-align:center">
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(24px,3.4vw,34px);color:#fff;margin:0 0 14px">جاهز تبدأ قصتك بـ Vertex؟</h3>
+    <p style="color:#ede9fe;font-size:15px;margin:0 0 26px">انضم لمجتمعنا على ديسكورد وتابع آخر التحديثات وجدول الافتتاح.</p>
+    <a href="https://discord.gg/3pFg2MjgA" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:#fff;color:#6d28d9;text-decoration:none;font-weight:700;font-size:16px;padding:15px 32px;border-radius:12px">
+      انضم الآن — discord.gg/3pFg2MjgA
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="padding:30px 24px;text-align:center;background:#0b0710;border-top:1px solid rgba(167,139,250,0.12)">
+    <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:.08em;color:#c4b5fd;font-size:14px;margin-bottom:10px">VERTEX RP</div>
+    <div style="display:flex;justify-content:center;margin-bottom:12px">
+      <a href="https://x.com/ksa_m7_?s=11" target="_blank" rel="noopener" aria-label="حساب تويتر" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;border:1px solid rgba(167,139,250,0.3);color:#cabdea;text-decoration:none">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+    </div>
+    <div style="color:#746689;font-size:12.5px">جميع الحقوق محفوظة © VRRP — Vertex RolePlay</div>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var rulesData = {
+    crime: [
+      ['١','تكوين العصابات','يسمح بتكوين عصابة بعدد أعضاء لا يتجاوز الحد المسموح من نظام السيرفر، وتسجيلها رسميًا قبل البدء بأي نشاط.'],
+      ['٢','الحد الأدنى للعمليات الكبرى','عمليات مثل سرقة البنك أو القافلة تحتاج عدد لاعبين أدنى، ولا يجوز تنفيذها بعدد أقل لتفادي الفيل RP.'],
+      ['٣','منع استهداف نفس الشخص بشكل متكرر','يمنع ملاحقة نفس اللاعب أو نفس العائلة أكثر من مرة خلال فترة قصيرة بدون داعٍ رول بلاي واضح.'],
+      ['٤','تفعيل العمليات الكبرى','أي عملية إجرامية كبرى تحتاج تفعيل أو إشعار مسبق للإدارة حسب الآلية المعلنة داخل السيرفر.'],
+      ['٥','الأسلحة حسب المستوى','يمنع استخدام أسلحة أو معدات تفوق مستوى شخصيتك أو مستوى العصابة المسموح به.']
+    ],
+    families: [
+      ['١','تسجيل العائلة رسميًا','كل عائلة تسجل اسمها وشعارها عبر الإدارة قبل مزاولة أي نشاط باسمها داخل السيرفر.'],
+      ['٢','منع تكرار الاسم أو الشعار','يمنع وجود أكثر من عائلة بنفس الاسم أو نفس الشعار أو نفس الهوية البصرية.'],
+      ['٣','حل النزاعات داخل الرول بلاي','أي خلاف بين عائلتين يُدار بالكامل داخل اللعبة عبر رول بلاي، ولا يجوز نقله للديسكورد أو التواصل الخاص.'],
+      ['٤','نطاق النفوذ والعدد','عدد أعضاء العائلة ونطاق نفوذها (الأراضي، الأعمال) يخضع لما يحدده نظام السيرفر.']
+    ],
+    police: [
+      ['١','الزي والإجراءات الرسمية','الالتزام بالزي الرسمي والإجراءات القانونية المعتمدة أثناء ساعات الدوام الرسمي.'],
+      ['٢','التدرج في استخدام القوة','يمنع استخدام القوة المفرطة؛ التهدئة والتفاوض لهما الأولوية قبل أي اشتباك مباشر.'],
+      ['٣','سرية التحقيقات','يمنع تسريب أو مشاركة معلومات أي تحقيق جارٍ مع أطراف خارج الجهاز الأمني.'],
+      ['٤','الحياد المهني','التعامل مع كل الأطراف بناءً على القانون فقط، دون محاباة لصالح أي طرف أو عصابة.']
+    ],
+    ems: [
+      ['١','الحياد التام','فريق الإسعاف محايد بالكامل ولا يتدخل في أي نزاع أو عملية إجرامية جارية.'],
+      ['٢','أولوية إنقاذ الأرواح','الأولوية القصوى دائمًا لإنقاذ المصابين بغض النظر عن الطرف أو الجهة التي ينتمون لها.'],
+      ['٣','سرية البيانات الطبية','يمنع تسريب أي معلومة طبية عن حالة أي لاعب لأي جهة خارج نطاق العمل الطبي.']
+    ],
+    judicial: [
+      ['١','جلسات علنية بحضور الأطراف','كل قضية تُعرض أمام القاضي المعتمد بالسيرفر بحضور الأطراف المعنية داخل الرول بلاي.'],
+      ['٢','الحكم بناءً على الأدلة','الأحكام تصدر فقط بناءً على الأدلة والوقائع المقدمة داخل الرول بلاي، لا على معلومات خارجية.'],
+      ['٣','حق الدفاع','يحق لأي متهم طلب محامي دفاع قبل صدور الحكم النهائي بحقه.']
+    ],
+    general: [
+      ['١','منع الغش والتعديل','يمنع استخدام أي برنامج غش أو تعديل لملفات اللعبة يمنح ميزة غير عادلة.'],
+      ['٢','احترام الأعضاء','يمنع التحرش أو التنمر أو الإساءة بأي شكل داخل الشات الصوتي أو النصي.'],
+      ['٣','منع الإعلانات الخارجية','يمنع الإعلان عن سيرفرات أو خدمات أخرى داخل ديسكورد Vertex أو داخل اللعبة.'],
+      ['٤','حل الخلافات عبر الدعم','أي خلاف أو شكوى تُقدَّم عبر تذكرة دعم رسمية، لا بالنقاش العلني.']
+    ],
+    whitelist: [
+      ['١','استمارة تقديم كاملة وصادقة','يشترط تعبئة استمارة طلب التفعيل كاملة وبمعلومات صحيحة لضمان قبول الطلب.'],
+      ['٢','مقابلة تقييم قصيرة','يتطلب التفعيل حضور مقابلة صوتية قصيرة مع فريق التقييم بعد قبول الطلب مبدئيًا.'],
+      ['٣','تفعيل شخصي غير قابل للتحويل','التفعيل مرتبط بحسابك فقط، ويمنع بيعه أو تحويله أو مشاركته مع أي شخص آخر.'],
+      ['٤','الصدق في المعلومات','أي معلومة غير صحيحة داخل الاستمارة أو المقابلة تؤدي لرفض الطلب نهائيًا.']
+    ]
+  };
+
+  var panelsEl = document.getElementById('panels');
+  Object.keys(rulesData).forEach(function(cat, idx){
+    var panel = document.createElement('div');
+    panel.className = 'rule-panel' + (idx === 0 ? ' active' : '');
+    panel.id = 'panel-' + cat;
+    rulesData[cat].forEach(function(r){
+      var row = document.createElement('div');
+      row.style.cssText = 'display:flex;gap:16px;align-items:flex-start;background:#140d22;border:1px solid rgba(167,139,250,0.18);border-radius:14px;padding:20px 22px';
+      row.innerHTML =
+        '<div style="flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:rgba(139,92,246,0.18);color:#c4b5fd;display:flex;align-items:center;justify-content:center;font-family:\'Space Grotesk\',sans-serif;font-weight:700">' + r[0] + '</div>' +
+        '<div><div style="font-weight:700;color:#f4f0fb;margin-bottom:4px">' + r[1] + '</div><div style="color:#aea0cc;font-size:14px;line-height:1.8">' + r[2] + '</div></div>';
+      panel.appendChild(row);
+    });
+    panelsEl.appendChild(panel);
+  });
+
+  document.querySelectorAll('.tab-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.tab-btn').forEach(function(b){ b.classList.remove('active'); });
+      document.querySelectorAll('.rule-panel').forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById('panel-' + btn.dataset.cat).classList.add('active');
+    });
+  });
+
+  var storeItems = [
+    ['💵','باقة عملة داخل اللعبة','دفعة عملة نقدية داخل اللعبة لتسريع بداية شخصيتك.','$5'],
+    ['🚗','سيارة مميزة حصرية','موديل سيارة حصري غير متاح بالمتاجر العادية داخل اللعبة.','$15'],
+    ['🧑','خانة شخصية إضافية','خانة إضافية لإنشاء شخصية ثانية على نفس حسابك.','$8'],
+    ['✏️','تغيير اسم الشخصية','تغيير الاسم الأول والأخير لشخصيتك مرة واحدة.','$3'],
+    ['📦','مساحة تخزين إضافية','زيادة سعة الحقيبة أو المخزن الشخصي لشخصيتك.','$6']
+  ];
+  var storeGrid = document.getElementById('storeGrid');
+  storeItems.forEach(function(it){
+    var card = document.createElement('div');
+    card.className = 'vrp-card';
+    card.style.cssText = 'background:#140d22;border:1px solid rgba(167,139,250,0.18);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px';
+    card.innerHTML =
+      '<div style="width:40px;height:40px;border-radius:10px;background:rgba(139,92,246,0.18);display:flex;align-items:center;justify-content:center;font-size:18px">' + it[0] + '</div>' +
+      '<div style="font-weight:700;color:#f4f0fb;font-size:15.5px">' + it[1] + '</div>' +
+      '<div style="color:#9c8fbb;font-size:13px;line-height:1.7;flex:1">' + it[2] + '</div>' +
+      '<div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">' +
+        '<span style="font-family:\'Space Grotesk\',sans-serif;font-weight:700;font-size:18px;color:#c4b5fd">' + it[3] + '</span>' +
+        '<span style="font-size:11.5px;color:#766891;border:1px solid rgba(167,139,250,0.3);padding:4px 10px;border-radius:999px">عبر الديسكورد</span>' +
+      '</div>';
+    storeGrid.appendChild(card);
+  });
+
+  var tiers = [
+    { name:'الأساسية', price:'$7', highlight:false, perks:['أولوية دخول متوسطة في قائمة الانتظار','شارة مميزة بجانب اسمك في الديسكورد'] },
+    { name:'المميزة', price:'$15', highlight:true, perks:['أولوية دخول عالية + تخطي جزء من قائمة الانتظار','وصول مبكر بيومين قبل التحديثات العامة','خانة تخزين إضافية واحدة'] },
+    { name:'النخبة', price:'$25', highlight:false, perks:['أولوية دخول قصوى — شبه فورية','وصول مبكر بـ٤ أيام قبل التحديثات العامة','خانتا تخزين إضافيتان','مقابلة تفعيل سريعة بدون قائمة انتظار'] }
+  ];
+  var tiersGrid = document.getElementById('tiersGrid');
+  tiers.forEach(function(t){
+    var card = document.createElement('div');
+    card.style.cssText = 'position:relative;border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;gap:14px;background:#140d22;border:1px solid ' + (t.highlight ? '#8b5cf6' : 'rgba(167,139,250,0.18)') + ';' + (t.highlight ? 'box-shadow:0 10px 30px rgba(139,92,246,0.35);' : '');
+    var badge = t.highlight ? '<span style="position:absolute;top:-12px;inset-inline-start:24px;background:#8b5cf6;color:#fff;font-size:11.5px;font-weight:700;padding:4px 12px;border-radius:999px">الأفضل قيمة</span>' : '';
+    var perksHtml = t.perks.map(function(p){
+      return '<div style="display:flex;gap:8px;align-items:flex-start;font-size:13.5px;color:#cabdea;line-height:1.6"><span style="color:#8b5cf6;flex:0 0 auto">✓</span><span>' + p + '</span></div>';
+    }).join('');
+    var ctaStyle = t.highlight
+      ? 'background:#8b5cf6;color:#fff;border:1px solid #8b5cf6;'
+      : 'background:transparent;color:#efeaf7;border:1px solid rgba(239,234,247,0.25);';
+    card.innerHTML = badge +
+      '<div style="font-family:\'Space Grotesk\',sans-serif;font-weight:700;font-size:20px;color:#f4f0fb">' + t.name + '</div>' +
+      '<div style="display:flex;align-items:baseline;gap:6px"><span style="font-family:\'Space Grotesk\',sans-serif;font-weight:700;font-size:30px;color:#c4b5fd">' + t.price + '</span><span style="color:#8d7fa8;font-size:13px">/ شهريًا</span></div>' +
+      '<div style="display:flex;flex-direction:column;gap:9px;margin-top:4px">' + perksHtml + '</div>' +
+      '<a href="https://discord.gg/3pFg2MjgA" target="_blank" rel="noopener" style="margin-top:10px;text-align:center;text-decoration:none;font-weight:700;font-size:14px;padding:12px 16px;border-radius:10px;' + ctaStyle + '">اطلب عبر الديسكورد</a>';
+    tiersGrid.appendChild(card);
+  });
+})();
+</script>
+</body>
+</html>
